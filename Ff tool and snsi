@@ -1,0 +1,126 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Free Fire Tips & Tricks — Ahmad's Guide</title>
+  <style>
+    :root{--accent:#ff5722;--bg:#0f1720;--card:#0b1220;--text:#e6eef8}
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,system-ui,Arial;background:linear-gradient(180deg,var(--bg),#07101a);color:var(--text);-webkit-font-smoothing:antialiased}
+    header{padding:20px;text-align:center;background:linear-gradient(90deg,rgba(255,87,34,0.08),transparent);backdrop-filter:blur(6px)}
+    header h1{margin:0;font-size:20px}
+    .container{max-width:900px;margin:18px auto;padding:12px}
+    .card{background:var(--card);border-radius:12px;padding:14px;margin-bottom:12px;box-shadow:0 6px 18px rgba(0,0,0,0.5)}
+    h2{margin:6px 0 10px;font-size:16px;color:var(--accent)}
+    p{margin:6px 0 10px;line-height:1.45;color:#cfe6ff}
+    ul{padding-left:18px}
+    li{margin:6px 0}
+    .grid{display:grid;grid-template-columns:1fr;gap:10px}
+    @media(min-width:760px){.grid{grid-template-columns:1fr 1fr}}
+    .btn{display:inline-block;padding:8px 12px;border-radius:8px;background:var(--accent);color:#fff;text-decoration:none;font-weight:600}
+    .danger{background:#d9534f}
+    footer{margin-top:16px;text-align:center;color:#9fb8d9;font-size:13px}
+    .kbd{display:inline-block;padding:4px 8px;border-radius:6px;background:#071827;font-weight:700;border:1px solid rgba(255,255,255,0.03)}
+  </style>
+</head>
+<body>
+  <header>
+    <h1>Free Fire Tips & Tricks — Mobile Friendly Guide</h1>
+    <small>Simple strategies, sensitivity settings, movement, and fair-play advice</small>
+  </header>
+
+  <div class="container">
+    <div class="card">
+      <h2>About this guide</h2>
+      <p>This page contains safe, legal tips & tricks to improve your Free Fire gameplay — sensitivity, movement, weapon choices, map awareness and training routines. <strong>It does not include or link to hacks, cheats, or illegal tools.</strong> Using hacks can get your account banned and may expose your device to malware.</p>
+    </div>
+
+    <div class="grid">
+      <div class="card">
+        <h2>Beginner's checklist</h2>
+        <ul>
+          <li>Always drop in less crowded zones to loot up quickly.</li>
+          <li>Prioritize vest and helmet; level 2 vest can save you in early fights.</li>
+          <li>Use earphones to hear footsteps and enemy direction.</li>
+          <li>Keep a medkit and at least 2 energy items.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Sensitivity & Controls (mobile)</h2>
+        <p>These are starting points — tune them to your device and finger style:</p>
+        <ul>
+          <li><strong>General</strong>: 90–110</li>
+          <li><strong>Red Dot</strong>: 85–95</li>
+          <li><strong>2x Scope</strong>: 60–80</li>
+          <li><strong>4x/8x</strong>: 30–50</li>
+        </ul>
+        <p>Practice in the training area — small changes (±5) make big differences.</p>
+      </div>
+
+      <div class="card">
+        <h2>Movement & Aim tips</h2>
+        <ul>
+          <li>Use slide + crouch combo to dodge bullets mid-fight.</li>
+          <li>Peek-bang from cover: tap to peek, shoot, and back to cover.</li>
+          <li>Use strafing (move left/right) while aiming to make yourself harder to hit.</li>
+          <li>Fire in short bursts at range; full-auto only in close fights.</li>
+        </ul>
+      </div>
+
+      <div class="card">
+        <h2>Weapon choices & attachments</h2>
+        <ul>
+          <li>SMGs (MP40, UMP) for close range; ARs (AK, M4A1) for mid-range.</li>
+          <li>Use red dot or 2x for most AR fights on mobile.</li>
+          <li>Laser + Extended Mag improves hip-fire and reload time.</li>
+        </ul>
+      </div>
+    </div>
+
+    <div class="card">
+      <h2>Advanced tips</h2>
+      <ul>
+        <li>Sound-check: learn the difference between running and walking footsteps.</li>
+        <li>Rotate early: move with the safe zone, not against it.</li>
+        <li>Grenade timing: throw grenades to flush enemies from cover or force movement.</li>
+        <li>Use natural cover (trees, rocks, buildings) instead of open ground.</li>
+      </ul>
+    </div>
+
+    <div class="card">
+      <h2>Why you should avoid hacks & cheats</h2>
+      <p>Hacks may promise quick wins but they come with real risks:</p>
+      <ul>
+        <li>Account ban — Garena actively bans accounts using cheats.</li>
+        <li>Malware risk — many "hack" downloads contain viruses or trojans.</li>
+        <li>Loss of progress and money spent on the account.</li>
+      </ul>
+      <p>If you see cheat tools advertised, report them to the official game support. Stick to fair play — it's safer and more satisfying.</p>
+    </div>
+
+    <div class="card">
+      <h2>Training routine (15–30 minutes)</h2>
+      <ol>
+        <li>5 min — Warm-up: aim practice in training area (headshots focus).</li>
+        <li>5–10 min — Movement drills: strafing + sliding vs bots.</li>
+        <li>5–10 min — Weapon practice: spray control and attachment testing.</li>
+        <li>Optional — 1 practice match to apply techniques.</li>
+      </ol>
+    </div>
+
+    <div class="card">
+      <h2>Want this site live?</h2>
+      <p>If you want, you can publish this file for free with GitHub Pages (I gave steps inside the page). If you want me to help you publish, tell me and I will guide you step-by-step — I can't log into your accounts, but I will give exact clicks and text to paste.</p>
+      <p><a class="btn" href="#" onclick="alert('To publish: create a GitHub repo, upload this file as index.html, then enable Pages from branch main/root.');return false;">How to publish (quick)</a>
+      <a class="btn danger" href="#" onclick="alert('Hacks are not provided. Using hacks is risky and not allowed.');return false;" style="margin-left:8px">About hacks (important)</a></p>
+    </div>
+
+    <footer>
+      Made with ❤️ — Ask me to add your name, custom tips, or images.
+    </footer>
+  </div>
+
+</body>
+</html>
